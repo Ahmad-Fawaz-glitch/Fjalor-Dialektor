@@ -1,0 +1,616 @@
+/* RESET DHE RREGULLAT GLOBALE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --bg-color: #f8f9fa;
+    --text-color: #1a1a1a;
+    --primary-red: #d90429;
+    --secondary-black: #2b2d42;
+    --accent-gray: #edf2f4;
+    --glass-bg: rgba(255, 255, 255, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.4);
+    --shadow: rgba(0, 0, 0, 0.08);
+}
+
+.dark-theme {
+    --bg-color: #121212;
+    --text-color: #f8f9fa;
+    --primary-red: #ef233c;
+    --secondary-black: #0d0d0d;
+    --accent-gray: #1a1a1a;
+    --glass-bg: rgba(26, 26, 26, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --shadow: rgba(0, 0, 0, 0.4);
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.4s ease, color 0.4s ease;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent; /* Zbut klikimin në pajisjet me prekje */
+}
+
+/* KONTROLLET E SIPËRME FIKSE */
+.top-controls {
+    position: fixed;
+    top: 85px;
+    right: 20px;
+    z-index: 1000;
+    display: flex;
+    gap: 12px;
+}
+
+.control-btn {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(8px);
+    padding: 10px 16px; /* Butona më të kapshëm për Smart Labs */
+    border-radius: 20px;
+    cursor: pointer;
+    color: var(--text-color);
+    font-size: 0.95rem;
+    font-weight: 600;
+    box-shadow: 0 4px 6px var(--shadow);
+    transition: all 0.3s ease;
+}
+
+.control-btn:hover {
+    background: var(--primary-red);
+    color: white;
+}
+
+/* NAVBAR RESPONSIVE */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 75px;
+    background: rgba(43, 45, 66, 0.93);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    z-index: 999;
+    border-bottom: 3px solid var(--primary-red);
+}
+
+.nav-logo {
+    color: white;
+    font-weight: 800;
+    font-size: 1.6rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 18px;
+    flex-wrap: wrap; /* Parandalon daljen e menusë jashtë në ekrane të mesme */
+}
+
+.nav-links a {
+    color: #edf2f4;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--primary-red);
+}
+
+/* HERO SECTION */
+.hero-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    padding-top: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: url('https://images.unsplash.com/photo-1569336415962-a4bd9f69cd83?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.68);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 950px;
+    padding: 24px;
+    color: white;
+}
+
+.main-title {
+    font-size: 3.2rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+}
+
+.sub-title {
+    font-size: 1.9rem;
+    color: var(--primary-red);
+    margin-top: 12px;
+    font-weight: 700;
+}
+
+.school-info {
+    margin: 20px 0;
+    font-size: 1.2rem;
+    letter-spacing: 0.5px;
+    background: rgba(0,0,0,0.3);
+    display: inline-block;
+    padding: 8px 20px;
+    border-radius: 8px;
+}
+
+.glass {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(12px);
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 8px 32px var(--shadow);
+}
+
+.welcome-box {
+    margin-top: 30px;
+    color: var(--text-color);
+    text-align: left;
+}
+
+.welcome-box h3 {
+    color: var(--primary-red);
+    margin-bottom: 10px;
+}
+
+.cta-btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 35px;
+    background: var(--primary-red);
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 30px;
+    box-shadow: 0 4px 15px rgba(217, 4, 41, 0.4);
+    transition: transform 0.2s ease, background 0.2s ease;
+    border: none;
+    cursor: pointer;
+    font-size: 1.05rem;
+}
+
+.cta-btn:hover {
+    transform: translateY(-3px);
+    background: #b30322;
+}
+
+/* SECTIONS STRUCTURE */
+.section-container {
+    padding: 90px 8%;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.bg-dark-section {
+    background-color: var(--accent-gray);
+}
+
+.section-heading {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 50px;
+    position: relative;
+    text-transform: uppercase;
+}
+
+.section-heading::after {
+    content: '';
+    position: absolute;
+    bottom: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90px;
+    height: 5px;
+    background-color: var(--primary-red);
+    border-radius: 3px;
+}
+
+.sub-heading {
+    font-size: 1.7rem;
+    margin: 45px 0 25px 0;
+    text-align: center;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-icon {
+    font-size: 2.6rem;
+    color: var(--primary-red);
+    margin-bottom: 15px;
+}
+
+/* TIMELINE */
+.timeline {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.timeline::after {
+    content: '';
+    position: absolute;
+    width: 4px;
+    background: var(--primary-red);
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.timeline-item {
+    padding: 25px 35px;
+    position: relative;
+    width: 50%;
+    margin-bottom: 25px;
+}
+
+.timeline-item:nth-child(odd) { left: 0; }
+.timeline-item:nth-child(even) { left: 50%; }
+
+.time {
+    font-weight: 800;
+    color: var(--primary-red);
+    margin-bottom: 5px;
+    font-size: 1.1rem;
+}
+
+/* SEARCH & DICTIONARY */
+.search-container {
+    display: flex;
+    gap: 12px;
+    max-width: 650px;
+    margin: 0 auto 35px auto;
+    padding: 12px;
+}
+
+.search-container input {
+    flex: 1;
+    padding: 12px 18px;
+    border-radius: 8px;
+    border: 1px solid var(--glass-border);
+    background: var(--bg-color);
+    color: var(--text-color);
+    font-size: 1rem;
+}
+
+.search-container button {
+    background: var(--primary-red);
+    color: white;
+    border: none;
+    padding: 0 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1rem;
+}
+
+.word-of-day-box {
+    max-width: 650px;
+    margin: 0 auto 45px auto;
+    border-left: 6px solid var(--primary-red);
+}
+
+.accordion-item {
+    margin-bottom: 12px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.accordion-header {
+    background: var(--secondary-black);
+    color: white;
+    padding: 18px 25px;
+    width: 100%;
+    text-align: left;
+    border: none;
+    font-size: 1.25rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.accordion-content {
+    background: var(--glass-bg);
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out, padding 0.3s ease;
+    padding: 0 25px;
+}
+
+.word-entry {
+    padding: 18px 0;
+    border-bottom: 1px dashed var(--glass-border);
+}
+
+.dialect-word {
+    font-size: 1.4rem;
+    color: var(--primary-red);
+    font-weight: 700;
+}
+
+.word-details {
+    margin-top: 6px;
+    padding-left: 15px;
+    border-left: 3px solid var(--text-color);
+}
+
+.highlight {
+    color: var(--primary-red);
+    font-weight: 700;
+}
+
+/* INTERACTIVE GAMES - OPTIMIZED FOR SMARTBOARDS */
+.game-box {
+    padding: 35px;
+    border-radius: 14px;
+}
+
+.options-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.game-opt {
+    padding: 16px 20px; /* Alokim i madh hapësire për prekje me gisht në Smart Lab */
+    border: 1px solid var(--glass-border);
+    background: var(--accent-gray);
+    color: var(--text-color);
+    font-weight: 600;
+    font-size: 1.05rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-align: left;
+}
+
+.game-opt:hover:not(:disabled) {
+    background: var(--secondary-black);
+    color: white;
+}
+
+.game-opt:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+}
+
+.game-result {
+    margin-top: 20px;
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.blank-space {
+    border-bottom: 3px dashed var(--primary-red);
+    padding: 0 20px;
+    font-weight: 700;
+    color: var(--primary-red);
+}
+
+/* MEMORY GAME GRID */
+.memory-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    max-width: 550px;
+    margin: 25px auto 0 auto;
+}
+
+.memory-card {
+    height: 90px;
+    background: var(--secondary-black);
+    color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1rem;
+    text-align: center;
+    border-radius: 8px;
+    cursor: pointer;
+    user-select: none;
+    padding: 8px;
+    transition: background 0.3s;
+}
+
+.memory-card.flipped {
+    background: var(--glass-bg);
+    color: var(--text-color);
+    border: 2px solid var(--primary-red);
+}
+
+.memory-card.matched {
+    background: #2a9d8f;
+    color: white;
+    cursor: default;
+}
+
+/* WHEEL OPTIMIZATION */
+.wheel-wrapper {
+    width: 220px;
+    height: 220px;
+    margin: 25px auto;
+    position: relative;
+}
+
+.wheel-element {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border: 10px solid var(--primary-red);
+    background: var(--secondary-black);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.1rem;
+    transition: transform 3s cubic-bezier(0.1, 0.8, 0.3, 1);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* INTERACTIVE MAP */
+.map-mockup {
+    position: relative;
+    width: 100%;
+    height: 380px;
+    background: var(--secondary-black);
+    border-radius: 12px;
+    margin-bottom: 25px;
+    background-image: radial-gradient(circle, #3d3f58 12%, transparent 13%);
+    background-size: 16px 16px;
+}
+
+.map-pin {
+    position: absolute;
+    padding: 12px 22px; /* Pins më të mëdhenj për monitorët e laboratorit */
+    background: var(--primary-red);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    transition: transform 0.2s;
+}
+
+.map-pin:hover { transform: scale(1.15); }
+.tirana { top: 35%; left: 45%; }
+.durresi { top: 32%; left: 18%; }
+.elbasani { top: 62%; left: 55%; }
+.kavaja { top: 48%; left: 24%; }
+
+.map-info-box {
+    padding: 25px;
+    background: var(--glass-bg);
+    border-radius: 10px;
+    min-height: 90px;
+    text-align: center;
+    font-size: 1.15rem;
+    font-weight: 600;
+}
+
+/* STATISTIKAT DHE GRAPHS */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    text-align: center;
+}
+
+.stat-card .stat-number {
+    font-size: 3.5rem;
+    font-weight: 900;
+    color: var(--primary-red);
+}
+
+.bar-chart {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.bar-wrapper { display: flex; align-items: center; }
+.bar-label { width: 200px; font-weight: 600; font-size: 1.05rem; }
+.bar {
+    background: var(--primary-red);
+    color: white;
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: 700;
+    text-align: right;
+    box-shadow: inset 0 -3px 0 rgba(0,0,0,0.15);
+}
+
+/* ACADEMIC & GROUPS */
+.group-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.member-card h4 { font-size: 1.4rem; color: var(--primary-red); }
+.member-card h5 { font-size: 1rem; opacity: 0.75; margin-bottom: 12px; }
+.member-card ul { padding-left: 20px; font-size: 0.95rem; line-height: 1.6; }
+
+.main-footer {
+    background: var(--secondary-black);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    font-size: 0.95rem;
+    border-top: 4px solid var(--primary-red);
+}
+
+/* RESPONSIVE BREAKPOINTS GLOBAL OPTIMIZATION */
+@media (max-width: 1024px) {
+    .nav-links { display: none; } /* Kthehet në modalitet prezantimi të pastër në tableta/ekrane të vogla */
+    .grid-2 { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+    .stats-grid { grid-template-columns: 1fr; }
+    .timeline::after { left: 20px; }
+    .timeline-item { width: 100%; left: 0 !important; padding-left: 45px; }
+    .memory-grid { grid-template-columns: repeat(3, 1fr); }
+    .main-title { font-size: 2.2rem; }
+    .sub-title { font-size: 1.4rem; }
+    .section-container { padding: 60px 5%; }
+}

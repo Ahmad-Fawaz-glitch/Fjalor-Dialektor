@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fjalori Dialektologjik - Klasa 10-2 (Myslym Keta)</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="light-theme">
+
+    <div class="top-controls">
+        <button id="theme-toggle" class="control-btn"><i class="fas fa-moon"></i> Tema</button>
+        <button id="audio-toggle" class="control-btn"><i class="fas fa-volume-mute"></i> Muzikë</button>
+        <audio id="bg-music" loop src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+    </div>
+
+    <!-- Fixed Navbar -->
+    <nav class="navbar">
+        <div class="nav-logo">Shqipja e Mesme</div>
+        <ul class="nav-links">
+            <li><a href="#home">Kreu</a></li>
+            <li><a href="#dialektet">Dialektet</a></li>
+            <li><a href="#historia">Historia</a></li>
+            <li><a href="#fjalori">Fjalori</a></li>
+            <li><a href="#lojerat">Lojëra</a></li>
+            <li><a href="#quiz">Kuiz</a></li>
+            <li><a href="#harta">Harta</a></li>
+            <li><a href="#statistika">Statistika</a></li>
+            <li><a href="#akademike">Metodologjia</a></li>
+            <li><a href="#grupi">Grupi</a></li>
+        </ul>
+    </nav>
+
+    <!-- 1. HOME PAGE -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="main-title">FJALORI DIALEKTOLOGJIK I SHQIPES</h1>
+            <h2 class="sub-title">E folmja e Shqipërisë së Mesme</h2>
+            <div class="school-info">
+                <p><strong>Shkolla:</strong> Myslym Keta</p>
+                <p><strong>Klasa:</strong> 10-2 | <strong>Viti Shkollor:</strong> 2025–2026</p>
+            </div>
+            
+            <div class="typewriter-container">
+                <p id="typewriter-text"></p>
+            </div>
+
+            <div class="welcome-box glass">
+                <h3>Mirë se vini</h3>
+                <p>Gjuha shqipe është një nga pasuritë më të mëdha kombëtare. Në treva të ndryshme të Shqipërisë ajo merr ngjyra të ndryshme përmes dialekteve dhe të folmeve popullore. Ky projekt synon të paraqesë një fjalor dialektologjik të Shqipërisë së Mesme, duke ruajtur fjalët tradicionale, kuptimet dhe përdorimin e tyre në jetën e përditshme.</p>
+            </div>
+            <a href="#fjalori" class="cta-btn">Hyr në Fjalor <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- 2. FAQJA RRETH DIALEKTEVE -->
+    <section id="dialektet" class="section-container">
+        <h2 class="section-heading">Rreth Dialekteve</h2>
+        <div class="grid-2">
+            <div class="text-block glass">
+                <h3>Çfarë është dialekti?</h3>
+                <p>Dialekti është një variant i gjuhës që përdoret në një zonë të caktuar gjeografike. Shqipja ndahet kryesisht në dy dialekte të mëdha: gegërishten dhe toskërishten. Secili prej tyre ka nëndialektet dhe të folmet lokale që pasurojnë spektrin gjuhësor kombëtar.</p>
+            </div>
+            <div class="text-block glass">
+                <h3>Shqipëria e Mesme</h3>
+                <p>Kjo zonë dialektore shtrihet kryesisht midis lumit Mat dhe lumit Shkumbin, duke përfshirë Tiranën, Durrësin, Elbasanin dhe Kavajën. Karakterizohet nga një ndikim i ndërsjellë kulturor urban dhe ruan trajta kalimtare midis veriut dhe jugut gjuhësor.</p>
+            </div>
+        </div>
+
+        <h3 class="sub-heading">Karakteristikat e të folmes</h3>
+        <div class="card-grid">
+            <div class="card glass">
+                <i class="fas fa-music card-icon"></i>
+                <h4>Karakteristika Fonetike</h4>
+                <p>Shkurtimi i fjalëve, rënia e zanoreve fundore dhe ndryshimet e tingujve (p.sh. kthimi i 'ë'-së në 'a' në raste të caktuara).</p>
+            </div>
+            <div class="card glass">
+                <i class="fas fa-book-open card-icon"></i>
+                <h4>Karakteristika Leksikore</h4>
+                <p>Përdorimi i fjalëve popullore të trashëguara brez pas brezi dhe ruajtja e termave specifikë të jetës shtëpiake e artizanatit.</p>
+            </div>
+            <div class="card glass">
+                <i class="fas fa-marker card-icon"></i>
+                <h4>Karakteristika Gramatikore</h4>
+                <p>Forma të veçanta të zgjedhimit të foljeve, përdorimi i trajtave të shkurtuara dhe strukturave idiomatike lokale.</p>
+            </div>
+            <div class="card glass">
+                <i class="fas fa-landmark card-icon"></i>
+                <h4>Karakteristika Kulturore</h4>
+                <p>Ndikimi i madh nga traditat, ritet familjare dhe zhvillimi historik i qyteteve kryesore të Shqipërisë së Mesme.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. HISTORIA E DIALEKTEVE -->
+    <section id="historia" class="section-container bg-dark-section">
+        <h2 class="section-heading">Historia e Dialekteve</h2>
+        <div class="timeline">
+            <div class="timeline-item glass">
+                <div class="time">Origjina</div>
+                <h4>Origjina e Gjuhës Shqipe</h4>
+                <p>Gjuha shqipe rrjedh nga ilirishtja e vjetër, duke u rritur si një degë e veçantë e familjes indoevropiane. Ndarja dialektore filloi të kristalizohej gjatë mesjetës për shkak të izolimit gjeografik dhe faktorëve socio-historikë.</p>
+            </div>
+            <div class="timeline-item glass">
+                <div class="time">Zhvillimi</div>
+                <h4>Zhvillimi i Dy Dialekteve</h4>
+                <p>Gegërishtja në veri dhe Toskërishtja në jug u zhvilluan paralelisht. Lumi Shkumbin shërbeu si një kufi natyror gjeografik, por kurrë si një pengesë për shkëmbimet e pasura shpirtërore e gjuhësore.</p>
+            </div>
+            <div class="timeline-item glass">
+                <div class="time">1972</div>
+                <h4>Shqipja Standarde</h4>
+                <p>Kongresi i Drejtshkrimit në vitin 1972 vendosi normën e njësuar të gjuhës standarde, duke u bazuar kryesisht në toskërishten bur duke integruar elemente të rëndësishme leksikore e strukturore nga mbarë Shqipëria.</p>
+            </div>
+            <div class="timeline-item glass">
+                <div class="time">Sot</div>
+                <h4>Ruajtja e Trashëgimisë</h4>
+                <p>Sot, studimi i dialekteve nuk shihet si kundërvënie ndaj normës standarde, bur si një mënyrë jetike për të dokumentuar rrënjët, pasurinë emocionale dhe kulturën e gjallë kombëtare.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. FJALORI DIALEKTOLOGJIK -->
+    <section id="fjalori" class="section-container">
+        <h2 class="section-heading">Fjalori Dialektologjik</h2>
+        
+        <div class="search-container glass">
+            <input type="text" id="search-input" placeholder="Kërko fjalë dialektore...">
+            <button id="search-btn"><i class="fas fa-search"></i></button>
+        </div>
+
+        <div class="word-of-day-box glass" id="word-of-day-container">
+            <h4><i class="fas fa-star text-gold"></i> Fjala e Ditës</h4>
+            <div id="word-of-day-content"></div>
+        </div>
+
+        <div class="accordion-container" id="dictionary-accordion"></div>
+    </section>
+
+    <!-- 5. KËNDI INTERAKTIV (LOJËRAT) -->
+    <section id="lojerat" class="section-container bg-dark-section">
+        <h2 class="section-heading">Këndi Interaktiv</h2>
+        
+        <!-- LLOJI 1 -->
+        <div class="game-box glass" id="g1-container">
+            <h3><i class="fas fa-gamepad"></i> Lojë 1: Gjeje Kuptimin (Mundësi e vetme)</h3>
+            <p>Çfarë kuptimi ka fjala dialektore: <strong>Katranos</strong>?</p>
+            <div class="options-grid">
+                <button class="game-opt" onclick="checkGame1(this, false)">I lodhur</button>
+                <button class="game-opt" onclick="checkGame1(this, true)">I nxirë / Bërë pis</button>
+                <button class="game-opt" onclick="checkGame1(this, false)">I gëzuar</button>
+            </div>
+            <div id="g1-result" class="game-result"></div>
+        </div>
+
+        <!-- LLOJI 2 -->
+        <div class="game-box glass mt-4" id="g2-container">
+            <h3><i class="fas fa-pen-nib"></i> Lojë 2: Plotëso Fjallinë (Mundësi e vetme)</h3>
+            <p>Gjyshja po <span class="blank-space">______</span> bukën në dhe mbylli derën e furrës.</p>
+            <div class="options-grid">
+                <button class="game-opt" onclick="checkGame2(this, true)">gatonte</button>
+                <button class="game-opt" onclick="checkGame2(this, false)">qulloste</button>
+                <button class="game-opt" onclick="checkGame2(this, false)">fluturonte</button>
+            </div>
+            <div id="g2-result" class="game-result"></div>
+        </div>
+
+        <!-- LLOJI 3 -->
+        <div class="game-box glass mt-4">
+            <h3><i class="fas fa-clone"></i> Lojë 3: Memory Game (Lidh Fjalët)</h3>
+            <div class="memory-grid" id="memory-game-board"></div>
+            <button class="cta-btn mt-2" onclick="initMemoryGame()">Rifillo Lojën e Kujtesës</button>
+        </div>
+
+        <!-- LLOJI 4 (RROTA ME ALTERNATIVA) -->
+        <div class="game-box glass mt-4 text-center">
+            <h3><i class="fas fa-dharmachakra"></i> Lojë 4: Rrota e Fjalëve me Alternativa</h3>
+            <div class="wheel-wrapper">
+                <div id="wheel" class="wheel-element">Zgjedh sfidën</div>
+            </div>
+            <button class="cta-btn mt-3" id="spin-btn" onclick="spinWheel()">Rrotullo Rrotën</button>
+            
+            <div id="wheel-question-area" class="mt-4 text-left" style="display: none;">
+                <h4 id="wheel-question-title" style="color: var(--primary-red);"></h4>
+                <div class="options-grid" id="wheel-options-container"></div>
+            </div>
+            <div id="wheel-result" class="game-result"></div>
+        </div>
+    </section>
+
+    <!-- 6. QUIZ FINAL -->
+    <section id="quiz" class="section-container">
+        <h2 class="section-heading">Kuizi Përfundimtar</h2>
+        <div id="quiz-container" class="quiz-box glass"></div>
+    </section>
+
+    <!-- 7. HARTA INTERAKTIVE -->
+    <section id="harta" class="section-container bg-dark-section">
+        <h2 class="section-heading">Harta Interaktive</h2>
+        <p class="text-center">Kliko mbi qytetet kryesore të Shqipërisë së Mesme për të zbuluar karakteristika rajonale.</p>
+        <div class="map-container glass">
+            <div class="map-mockup">
+                <button class="map-pin tirana" onclick="showMapWords('Tirana')">Tirana</button>
+                <button class="map-pin durresi" onclick="showMapWords('Durrësi')">Durrësi</button>
+                <button class="map-pin elbasani" onclick="showMapWords('Elbasani')">Elbasani</button>
+                <button class="map-pin kavaja" onclick="showMapWords('Kavaja')">Kavaja</button>
+            </div>
+            <div id="map-info-display" class="map-info-box">Kliko një qytet mbi hartë...</div>
+        </div>
+    </section>
+
+    <!-- 8. STATISTIKA -->
+    <section id="statistika" class="section-container">
+        <h2 class="section-heading">Statistikat e Projektit</h2>
+        <div class="stats-grid">
+            <div class="stat-card glass">
+                <span class="stat-number">72</span>
+                <p>Fjalë Dialektore të Mbledhura</p>
+            </div>
+            <div class="stat-card glass">
+                <span class="stat-number">36</span>
+                <p>Shkronja të Alfabetit të Mbuluara</p>
+            </div>
+            <div class="stat-card glass">
+                <span class="stat-number">4</span>
+                <p>Qytete Kryesore të Analizuara</p>
+            </div>
+        </div>
+        <div class="chart-container glass mt-4">
+            <h3>Shpërndarja e Fjalëve sipas Burimit</h3>
+            <div class="bar-chart">
+                <div class="bar-wrapper"><span class="bar-label">Libra dhe Fjalorë</span><div class="bar" style="width: 45%;">45%</div></div>
+                <div class="bar-wrapper"><span class="bar-label">Biseda me të Moshuar</span><div class="bar" style="width: 35%;">35%</div></div>
+                <div class="bar-wrapper"><span class="bar-label">Këngë dhe Folklor</span><div class="bar" style="width: 20%;">20%</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. PJESA AKADEMIKE -->
+    <section id="akademike" class="section-container bg-dark-section">
+        <h2 class="section-heading">Metodologjia dhe Konkluzionet</h2>
+        <div class="academic-content glass">
+            <h3>Metodologjia e Punës</h3>
+            <p>Fillimisht grupi mblodhi informacion nga literatura shkencore, bisedat me banorë të vjetër të zonës dhe burime të ndryshme gjuhësore. Më pas u përzgjodhën fjalët më karakteristike të të folmeve të Shqipërisë së Mesme. Fjalët u renditën sipas alfabetit të gjuhës shqipe dhe u kontrolluan për saktësi shkencore dhe kuptimore.</p>
+            
+            <h3>Qëllimi i Projektit</h3>
+            <p>Qëllimi i projektit është ruajtja dhe promovimi i pasurisë gjuhësore shqiptare përmes ndërtimit të një fjalori dialektologjik modern dhe interaktiv, duke i ofruar brezit të ri qasje digjitale te folklori ynë mbarëkombëtar.</p>
+            
+            <h3>Përfundimi</h3>
+            <p>Dialektet dhe të folmet lokale përbëjnë një pasuri të madhe kulturore dhe gjuhësore. Përmes këtij projekti kuptuam rëndësinë e ruajtjes së fjalëve tradicionale dhe ndikimin e tyre të drejtpërdrejtë në identitetin kombëtar.</p>
+        </div>
+    </section>
+
+    <!-- 10. FAQJA PUNA E GRUPIT -->
+    <section id="grupi" class="section-container">
+        <h2 class="section-heading">Puna e Grupit dhe Ndarja e Detyrave</h2>
+        <div class="group-grid">
+            <div class="member-card glass">
+                <div class="member-avatar"><i class="fas fa-user-tie"></i></div>
+                <h4>Ahmadi</h4>
+                <h5>Lider i Grupit</h5>
+                <ul>
+                    <li>Organizoi projektin dhe mbledhjet kërkimore</li>
+                    <li>Krijoi strukturën kryesore të website-it</li>
+                    <li>Koordinoi punën dhe kontrolloi përmbajtjen</li>
+                    <li>Ndihmoi në dizajnin dhe funksionimin interaktiv</li>
+                </ul>
+            </div>
+            <div class="member-card glass">
+                <div class="member-avatar"><i class="fas fa-search-location"></i></div>
+                <h4>Aleksandër</h4>
+                <h5>Kërkues Leksikor</h5>
+                <ul>
+                    <li>Mblodhi fjalët dialektore në terren</li>
+                    <li>Ndihmoi në renditjen alfabetike</li>
+                    <li>Kontrolloi kuptimet e sakta filologjike</li>
+                </ul>
+            </div>
+            <div class="member-card glass">
+                <div class="member-avatar"><i class="fas fa-pen-fancy"></i></div>
+                <h4>Anisa</h4>
+                <h5>Redaktore Gjuhësore</h5>
+                <ul>
+                    <li>Krijoi fjalitë shembull për fjalorin</li>
+                    <li>Ndihmoi në korrigjimin gjuhësor e sintaksor</li>
+                    <li>Sistematizoi të gjithë bazën e të dhënave</li>
+                </ul>
+            </div>
+            <div class="member-card glass">
+                <div class="member-avatar"><i class="fas fa-history"></i></div>
+                <h4>Dajana</h4>
+                <h5>Historiane & Dizajnere</h5>
+                <ul>
+                    <li>Hartoi pjesën historike të dialekteve</li>
+                    <li>Kërkoi informacion mbi ndikimin kulturor</li>
+                    <li>Punoi mbi prezantimin estetik vizual</li>
+                </ul>
+            </div>
+            <div class="member-card glass">
+                <div class="member-avatar"><i class="fas fa-code"></i></div>
+                <h4>Erlin</h4>
+                <h5>Zhvillues Interaktiv</h5>
+                <ul>
+                    <li>Ndihmoi në logjikën e lojërave</li>
+                    <li>Organizoi sistemin e kuizit final</li>
+                    <li>Testoi funksionet dhe animacionet</li>
+                </ul>
+            </div>
+            <div class="member-card glass">
+                <div class="member-avatar"><i class="fas fa-check-circle"></i></div>
+                <h4>Kledja</h4>
+                <h5>Garantuese e Cilësisë</h5>
+                <ul>
+                    <li>Ndihmoi në dizajnin estetik të kartave</li>
+                    <li>Krijoi strukturimin e përmbajtjes finale</li>
+                    <li>Kontrolloi drejtshkrimin përfundimtar</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <p>Projekt i realizuar nga nxënësit e klasës 10-2 &copy; Shkolla Myslym Keta</p>
+        <p>Viti shkollor 2025–2026 | Të gjitha të drejtat e rezervuara.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
